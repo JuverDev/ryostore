@@ -8726,16 +8726,8 @@
       "id": "qsbar",
       "license": "MIT",
       "manifest": "manifest.json",
-      "manifestSha256": "824dbe95961700ba7dd7393eee6ed7861f7774b3de7baea5ec478a825fba25e7",
+      "manifestSha256": "4fbdf2a891a3ddbd2dbcf33ff2264347054152d7b1f32626522279ff5a454aaa",
       "metadata": {
-        "resourceDelta": {
-          "cpuPct": 0.7,
-          "gpuMB": 44.7,
-          "launchesPerMin": 41.0,
-          "pssMB": 93.0,
-          "wakeupsPerSec": 63.2
-        },
-        "resourceTier": "heavy",
         "standaloneBar": true
       },
       "name": "QS Bar",
@@ -8743,22 +8735,22 @@
       "origin": "upstream",
       "parts": {
         "bar": {
-          "bytes": 1513740,
+          "bytes": 1514867,
           "files": 134,
           "name": "QS Bar"
         },
         "desktop": {
-          "bytes": 4963611,
+          "bytes": 4964738,
           "files": 167,
           "name": "QS Bar"
         },
         "preset/qsbar-default": {
-          "bytes": 15753,
+          "bytes": 16013,
           "files": 5,
           "name": "QS Bar"
         },
         "wallpaperPicker/qsbar-picker": {
-          "bytes": 133733,
+          "bytes": 133993,
           "files": 13,
           "name": "QS Bar Picker"
         }
@@ -8788,7 +8780,7 @@
         "panels"
       ],
       "upstream": "https://github.com/HANCORE-linux/quickshell-dots",
-      "version": "1.4.1"
+      "version": "1.4.2"
     },
     {
       "accent": "#5b9bff",

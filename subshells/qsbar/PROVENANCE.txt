@@ -33,3 +33,8 @@ closed.
 1.4.1 (2026-12-19) translated labels: the volume boost row, the equalizer
 toggle and the DNS provider buttons fit longer translations (elide, grow with
 the label, or shrink to fit) instead of running under their neighbours.
+
+1.4.2 (2026-12-19) network panel labels: the detail rows split label and value
+half and half, the speed-test button and the Wi-Fi toggle grow with their
+label, and a network name fills the room the tags leave instead of running
+under the saved/profile marks.
